@@ -2,3 +2,16 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  /* Переменные тёмной темы */
+  --page-color: #000028;
+  --main-color: #db00ff;
+  --accent-color: #ff0070;
+  --header-text-color: #000028;
+  --background-image: url(../images/cover-image-dark.png);
+  --button-color: #ff0070;
+  --button-hover-color: rgb(255, 0, 112, 0.4);
+  --background-text-color: #ff0070;
+  --card-text-color: #f1b2ce;
+  --bold-text-color: #000028;
+}
